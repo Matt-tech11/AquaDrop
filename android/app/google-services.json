@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "853853689011",
+    "project_id": "campusstore-282f9",
+    "storage_bucket": "campusstore-282f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853853689011:android:376ec32242193e1d280cc6",
+        "android_client_info": {
+          "package_name": "com.example.aqua_drop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "853853689011-ht2i0kpb9iqucq955j5ff0ki1olofedd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG3UN-rRgweMJFXw0xTcLLggZm4yjs5y4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "853853689011-ht2i0kpb9iqucq955j5ff0ki1olofedd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
